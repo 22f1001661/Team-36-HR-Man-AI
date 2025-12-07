@@ -1,0 +1,290 @@
+{
+  "resumes": [
+    {
+      "name": "Deepak Verma",
+      "summary": "Machine learning engineer who delivers ranking and recommendations for hiring workflows.",
+      "skills": [
+        "python",
+        "pytorch",
+        "recommender systems",
+        "mlops",
+        "sql",
+        "feature engineering"
+      ],
+      "experience": [
+        "Built deep learning rankers that improved candidate-job match quality",
+        "Implemented online feature stores and monitoring to keep scoring stable"
+      ],
+      "culture_tags": [
+        "quality",
+        "ownership",
+        "collaborative",
+        "mentorship"
+      ],
+      "years_experience": 1.5,
+      "notice_period_days": 15
+    },
+    {
+      "name": "Priya Nair",
+      "summary": "Applied NLP engineer specializing in multilingual resume parsing and search evaluation.",
+      "skills": [
+        "transformers",
+        "translation",
+        "ner",
+        "python",
+        "evaluation",
+        "vector search"
+      ],
+      "experience": [
+        "Fine-tuned multilingual models to extract structured attributes from resumes",
+        "Created evaluation harnesses that measure recall and precision across markets"
+      ],
+      "culture_tags": [
+        "research-friendly",
+        "curious",
+        "organized",
+        "mentorship"
+      ],
+      "years_experience": 2.0,
+      "notice_period_days": 20
+    },
+    {
+      "name": "Sushant Rao",
+      "summary": "Data engineer focused on reliable streaming and batch pipelines for ML features.",
+      "skills": [
+        "spark",
+        "kafka",
+        "airflow",
+        "python",
+        "data modeling",
+        "dbt"
+      ],
+      "experience": [
+        "Delivered real-time candidate signals that power ranking services",
+        "Optimized batch pipelines to reduce cloud spend and improve freshness"
+      ],
+      "culture_tags": [
+        "frugal",
+        "ownership",
+        "pragmatic",
+        "collaborative"
+      ],
+      "years_experience": 2.5,
+      "notice_period_days": 25
+    },
+    {
+      "name": "Abhishek Singh",
+      "summary": "Product manager shaping recruiter-facing features and experimentation plans.",
+      "skills": [
+        "product",
+        "experimentation",
+        "analytics",
+        "sql",
+        "storytelling",
+        "roadmapping"
+      ],
+      "experience": [
+        "Led experiment design for ranking updates and interpreted lift results",
+        "Authored transparent explanations of scoring signals for customers"
+      ],
+      "culture_tags": [
+        "empathetic",
+        "data-informed",
+        "transparent",
+        "collaborative"
+      ],
+      "years_experience": 3.0,
+      "notice_period_days": 30
+    },
+    {
+      "name": "Jordan Lee",
+      "summary": "Frontend engineer building explainability dashboards for hiring decisions.",
+      "skills": [
+        "typescript",
+        "react",
+        "graphql",
+        "design systems",
+        "testing",
+        "accessibility"
+      ],
+      "experience": [
+        "Developed dashboards that visualize why candidates were prioritized",
+        "Improved accessibility and performance for recruiter workflows"
+      ],
+      "culture_tags": [
+        "design-focused",
+        "quality",
+        "supportive",
+        "collaborative"
+      ],
+      "years_experience": 3.5,
+      "notice_period_days": 35
+    },
+    {
+      "name": "Maya Patel",
+      "summary": "People operations partner improving process design and labeling standards for talent data.",
+      "skills": [
+        "hrbp",
+        "process design",
+        "sql",
+        "data quality",
+        "facilitation",
+        "training"
+      ],
+      "experience": [
+        "Facilitated labeling workshops to align skills and seniority definitions",
+        "Drove retrospectives that refined recruiter and candidate communication"
+      ],
+      "culture_tags": [
+        "process",
+        "integrity",
+        "inclusive",
+        "supportive"
+      ],
+      "years_experience": 4.0,
+      "notice_period_days": 40
+    },
+    {
+      "name": "Tarun Gupta",
+      "summary": "Platform engineer securing and scaling ML services that support assessments.",
+      "skills": [
+        "python",
+        "kubernetes",
+        "terraform",
+        "observability",
+        "ci/cd",
+        "networking"
+      ],
+      "experience": [
+        "Hardened build pipelines and implemented policy-as-code for services",
+        "Rolled out tracing and alerting to reduce downtime during releases"
+      ],
+      "culture_tags": [
+        "reliable",
+        "security-first",
+        "ownership",
+        "calm-under-pressure"
+      ],
+      "years_experience": 4.5,
+      "notice_period_days": 45
+    },
+    {
+      "name": "Honey Singh",
+      "summary": "Data scientist skilled in experimentation, causal methods, and funnel analytics.",
+      "skills": [
+        "python",
+        "statistics",
+        "experimentation",
+        "sql",
+        "visualization",
+        "causal inference"
+      ],
+      "experience": [
+        "Designed controlled experiments to measure ranking performance",
+        "Built dashboards that track recruiter adoption and conversion"
+      ],
+      "culture_tags": [
+        "analytical",
+        "curious",
+        "practical",
+        "collaborative"
+      ],
+      "years_experience": 5.0,
+      "notice_period_days": 50
+    },
+    {
+      "name": "Great Khali",
+      "summary": "Backend engineer delivering APIs for search, recommendations, and profile enrichment.",
+      "skills": [
+        "python",
+        "fastapi",
+        "postgresql",
+        "redis",
+        "microservices",
+        "testing"
+      ],
+      "experience": [
+        "Built and scaled candidate search APIs with clear SLAs",
+        "Implemented caching and pagination strategies to improve response times"
+      ],
+      "culture_tags": [
+        "reliable",
+        "clear-communication",
+        "quality",
+        "mentorship"
+      ],
+      "years_experience": 1.5,
+      "notice_period_days": 55
+    },
+    {
+      "name": "Pooja Sharma",
+      "summary": "UX researcher focused on recruiter and candidate experiences across the hiring journey.",
+      "skills": [
+        "user research",
+        "interviewing",
+        "usability testing",
+        "journey mapping",
+        "insight synthesis"
+      ],
+      "experience": [
+        "Ran usability studies to refine matching explanations",
+        "Delivered journey maps that clarified pain points in the application flow"
+      ],
+      "culture_tags": [
+        "empathetic",
+        "facilitative",
+        "curious",
+        "collaborative"
+      ],
+      "years_experience": 2.0,
+      "notice_period_days": 60
+    },
+    {
+      "name": "Jayant Jain",
+      "summary": "Quality engineer ensuring reliable releases for hiring and assessment products.",
+      "skills": [
+        "automation",
+        "python",
+        "playwright",
+        "api testing",
+        "observability",
+        "risk assessment"
+      ],
+      "experience": [
+        "Built automated regression suites covering matching and scoring flows",
+        "Partnered with SRE to add health checks and synthetic monitoring"
+      ],
+      "culture_tags": [
+        "quality",
+        "calm-under-pressure",
+        "ownership",
+        "collaborative"
+      ],
+      "years_experience": 2.5,
+      "notice_period_days": 65
+    },
+    {
+      "name": "Sarthak Mukherjee",
+      "summary": "Customer success lead helping enterprise clients adopt hiring insights and tooling.",
+      "skills": [
+        "customer success",
+        "onboarding",
+        "data storytelling",
+        "support",
+        "training"
+      ],
+      "experience": [
+        "Onboarded recruiting teams to dashboards explaining ranking decisions",
+        "Documented best practices that reduced support tickets"
+      ],
+      "culture_tags": [
+        "customer-first",
+        "clear-communication",
+        "patient",
+        "collaborative"
+      ],
+      "years_experience": 3.0,
+      "notice_period_days": 70
+    }
+  ]
+}

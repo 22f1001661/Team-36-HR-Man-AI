@@ -1,0 +1,20 @@
+{
+  "title": "Senior Data Engineer",
+  "description": "Build and operate streaming data pipelines and feature stores that power ranking and analytics products.",
+  "skills": [
+    "python",
+    "spark",
+    "kafka",
+    "airflow",
+    "data modeling",
+    "sql"
+  ],
+  "culture_tags": [
+    "ownership",
+    "pragmatic",
+    "collaborative",
+    "frugal"
+  ],
+  "min_years_experience": 4,
+  "max_notice_period_days": 30
+}

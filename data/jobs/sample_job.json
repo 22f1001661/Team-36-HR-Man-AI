@@ -1,0 +1,23 @@
+{
+  "title": "Lead Machine Learning Engineer",
+  "description": "Lead the team that builds and improves matching and ranking services for our hiring platform. Partner with product, data, and infrastructure groups to design embeddings, scoring strategies, and monitoring that keep recommendations trustworthy for recruiters and candidates.",
+  "skills": [
+    "python",
+    "machine learning",
+    "mlops",
+    "feature engineering",
+    "sql",
+    "pytorch",
+    "recommender systems",
+    "transformers"
+  ],
+  "culture_tags": [
+    "customer-first",
+    "collaborative",
+    "mentorship",
+    "research-friendly",
+    "ownership"
+  ],
+  "min_years_experience": 5,
+  "max_notice_period_days": 45
+}

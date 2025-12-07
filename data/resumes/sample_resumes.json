@@ -1,0 +1,188 @@
+{
+  "resumes": [
+    {
+      "name": "Agastya",
+      "summary": "Machine learning engineer focusing on ranking systems and candidate matching for hiring platforms.",
+      "skills": [
+        "python",
+        "pytorch",
+        "recommender systems",
+        "mlops",
+        "sql"
+      ],
+      "experience": [
+        "Built embedding-based ranking models that improved candidate-job matches",
+        "Maintained online feature pipelines to keep scoring latency low"
+      ],
+      "culture_tags": [
+        "quality",
+        "ownership",
+        "collaborative",
+        "mentorship"
+      ],
+      "years_experience": 1.5,
+      "notice_period_days": 15
+    },
+    {
+      "name": "Anasuya",
+      "summary": "Applied NLP engineer who builds multilingual resume understanding and evaluation workflows.",
+      "skills": [
+        "transformers",
+        "translation",
+        "ner",
+        "python",
+        "evaluation"
+      ],
+      "experience": [
+        "Fine-tuned multilingual models to extract structured data from resumes",
+        "Designed evaluation suites comparing embeddings across languages"
+      ],
+      "culture_tags": [
+        "research-friendly",
+        "curious",
+        "organized",
+        "mentorship"
+      ],
+      "years_experience": 2.0,
+      "notice_period_days": 20
+    },
+    {
+      "name": "Arjuna",
+      "summary": "Data engineer specializing in streaming pipelines and feature stores for talent platforms.",
+      "skills": [
+        "spark",
+        "kafka",
+        "airflow",
+        "python",
+        "data modeling"
+      ],
+      "experience": [
+        "Built real-time data flows that feed ranking services",
+        "Simplified batch jobs to cut compute costs by 20%"
+      ],
+      "culture_tags": [
+        "frugal",
+        "ownership",
+        "pragmatic",
+        "collaborative"
+      ],
+      "years_experience": 2.5,
+      "notice_period_days": 25
+    },
+    {
+      "name": "Bhima",
+      "summary": "Product manager translating recruiter feedback into clear ranking requirements and experiments.",
+      "skills": [
+        "product",
+        "experimentation",
+        "analytics",
+        "sql",
+        "storytelling"
+      ],
+      "experience": [
+        "Led A/B tests that improved recruiter engagement",
+        "Published transparent guidelines explaining scoring criteria"
+      ],
+      "culture_tags": [
+        "empathetic",
+        "data-informed",
+        "transparent",
+        "collaborative"
+      ],
+      "years_experience": 3.0,
+      "notice_period_days": 30
+    },
+    {
+      "name": "Chandra",
+      "summary": "Frontend engineer creating dashboards that explain model recommendations to recruiters.",
+      "skills": [
+        "typescript",
+        "react",
+        "graphql",
+        "design systems",
+        "testing"
+      ],
+      "experience": [
+        "Shipped analytics dashboards clarifying why candidates were ranked",
+        "Improved accessibility across the hiring workspace"
+      ],
+      "culture_tags": [
+        "design-focused",
+        "quality",
+        "supportive",
+        "collaborative"
+      ],
+      "years_experience": 3.5,
+      "notice_period_days": 35
+    },
+    {
+      "name": "Devika",
+      "summary": "People operations partner defining processes, labels, and data quality standards for hiring pipelines.",
+      "skills": [
+        "hrbp",
+        "process design",
+        "sql",
+        "data quality",
+        "facilitation"
+      ],
+      "experience": [
+        "Organized labeling sessions to standardize skill taxonomies",
+        "Ran retrospectives to align hiring teams on candidate experience"
+      ],
+      "culture_tags": [
+        "process",
+        "integrity",
+        "inclusive",
+        "supportive"
+      ],
+      "years_experience": 4.0,
+      "notice_period_days": 40
+    },
+    {
+      "name": "Eklavya",
+      "summary": "Security-minded platform engineer building reliable services for assessment workloads.",
+      "skills": [
+        "python",
+        "kubernetes",
+        "terraform",
+        "observability",
+        "ci/cd"
+      ],
+      "experience": [
+        "Hardened CI pipelines and implemented least-privilege access for services",
+        "Introduced tracing that reduced incident resolution time"
+      ],
+      "culture_tags": [
+        "reliable",
+        "security-first",
+        "ownership",
+        "calm-under-pressure"
+      ],
+      "years_experience": 4.5,
+      "notice_period_days": 45
+    },
+    {
+      "name": "Gargi",
+      "summary": "Data scientist experienced in experimentation and causal analysis for hiring funnels.",
+      "skills": [
+        "python",
+        "statistics",
+        "experimentation",
+        "sql",
+        "visualization"
+      ],
+      "experience": [
+        "Designed experiments to measure ranking changes",
+        "Built dashboards tracking candidate conversion metrics"
+      ],
+      "culture_tags": [
+        "analytical",
+        "curious",
+        "practical",
+        "collaborative"
+      ],
+      "years_experience": 5.0,
+      "notice_period_days": 50
+    }
+  ]
+}
